@@ -1,0 +1,371 @@
+{
+    "İçindekiler": 8,
+    "1. Sıhhi Tesisat Planlaması ve Sıhhi Tesisatta Özel Konular": {
+        "1.1. Sıhhi Tesisatın Planlanması, Yerleşimi": {
+            "1.1.1. Konutlardaki Islak ve Kuru Hacimler": 13,
+            "1.1.2. Sıhhi Gereç Sayılarının Belirlenmesi ve Yerleşimi": 14
+        },
+        "1.2. Sıhhi Tesisatta Yeni Konular": {
+            "1.2.1. Soğutulmuş İçme Suyu Sistemleri": {
+                "1.2.1.1. İçme Suyu Soğutucuları ve Elemanları": 16,
+                "1.2.1.2. Merkezi ve Tekil Sistemler": 19,
+                "1.2.1.3. Merkezi Soğutulmuş İçme Suyu Sistemi Dizaynı": 21
+            },
+            "1.2.2. Lejyoner Hastalığı ve Tesisatta Alınabilecek Önlemler": {
+                "1.2.2.1. Kullanma Suyu Sistemleri": 26,
+                "1.2.2.2. Lejiyonella Dezenfeksiyonu": 26,
+                "1.2.2.3. Güneşle Su Isıtma Sistemlerindeki Lejiyonella Riski": 31
+            },
+            "1.2.3. Su Maliyetleri": 31,
+            "1.2.4. Sese Karşı Önlem": {
+                "1.2.4.1. Sese Karşı Alınabilecek Önlemler": 32,
+                "1.2.4.2. Pis Su Tesisatında Gürültü": 33
+            },
+            "1.2.5. Çöp Bacaları, Çöp Öğütme ve Yoketme": {
+                "1.2.5.1. Çöp Öğütücü Üniteler": 41
+            }
+        }
+    },
+    "2. Temiz Soğuk Su Tesisatı": {
+        "2.1. Temiz Su": {
+            "2.1.1. Yeni Ortaya Çıkarmak": 43,
+            "2.1.2. Geri Döndürme": 44,
+            "2.1.3. Yeniden Kullanma": 44,
+            "2.1.4. Projeye Başlamadan Önce Projecinin Elde Etmesi Gereken Su Bilgileri": 45,
+            "2.1.5. Suyun Korozif ve Taş Yapıcı Özelliği": 47
+        },
+        "2.2. Temiz Soğuk Su Tesisatı": {
+            "2.2.1. Suyun Depolanması": 48,
+            "2.2.2. Tahmini Su İhtiyacı": 48,
+            "2.2.3. Su Depoları": 50,
+            "2.2.4. Suyun Basınçlandırılması": 55
+        },
+        "2.3. Hidroforlar": {
+            "2.3.1. Hidroforların Seçim ve Hesap Yöntemleri": {
+                "2.3.1.1. Hidrofor Debisinin Q (m³/h) Hesaplanması": 59,
+                "2.3.1.2. Hidrofor Basıncının H (mSS) Hesaplanması": 61
+            },
+            "2.3.2. Analog Basınç Algılayıcılı, Elektronik Kontrollü Hidroforlar": 61,
+            "2.3.3. Membranlı Basınçlı Tankların Seçim ve Hesaplama Yöntemleri": 63,
+            "2.3.4. Hidroforların Montajı ve İşletmeye Alınması": 64,
+            "2.3.5. Hava Yastıklı Depolu Hidrofor Sistemleri": 66,
+            "2.3.6. İlave Şekil ve Tablolar": 69
+        },
+        "2.4. Temiz Su Tesisatı Boru Şebekesi": {
+            "2.4.1. Tesisatta Hızın Etkileri": 74,
+            "2.4.2. Temiz Su Tesisatında Suyun Geri Kaçmasına Karşı Önlem": 76,
+            "2.4.3. Temiz Su Tesisatı Tasarım İlkeleri": 80,
+            "2.4.4. Temiz Soğuk Su Tesisatı ile İlgili Pratik Notlar": 83
+        },
+        "2.5. Temiz Su Boru Tesisatı Hesabı": {
+            "2.5.1. Su Debisinin Hesabı": 85,
+            "2.5.2. Kullanma Yerlerindeki Akma Basınçları": 86,
+            "2.5.3. Şebeke Başlangıcındaki Basıncın Belirlenmesi": 87,
+            "2.5.4. Borulardaki Basınç Kayıplarının Hesabı": 87,
+            "2.5.5. Boru Tesisatının Çap Hesabı": 88
+        }
+    },
+    "3. Temiz Sıcak Su Tesisatı": {
+        "3.1. Sıcak Su Hazırlayıcıları": {
+            "3.1.1. Tekil (Lokal) Su Isıtıcılar": {
+                "3.1.1.1. Gazlı Şofbenler": 102,
+                "3.1.1.2. Elektrikli Termosifonlar": 103
+            },
+            "3.1.2. Merkezi Kullanma Sıcak Suyu Sistemleri": 103
+        },
+        "3.2. Boylerler": {
+            "3.2.1. Buderus duoCLEAN Boylerler": 108,
+            "3.2.2. İçten ve Dıştan Serpantinli Boyler Karşılaştırması": 112,
+            "3.2.3. Boyler Öncelikli Isıtma Sistemi": 115,
+            "3.2.4. Boyler Tesisatı": 115,
+            "3.2.5. Şofbenlerle Merkezi Sistemin Karşılaştırılması": 128,
+            "3.2.6. Boyler Soğuk Su Tesisat Bağlantısı": 130,
+            "3.2.7. Boylerlerde Emniyet": 133
+        },
+        "3.3. Kullanma Sıcak Suyu Dağıtım Tesisatı": {
+            "3.3.1. Sirkülasyon Hattı": 138,
+            "3.3.2. Boyler Isıtma Devresi Bağlantısı": {
+                "3.3.2.1. Sıcak Su ile Isıtma Halinde": 140,
+                "3.3.2.2. Doymuş Buharla Isıtma Halinde": 142
+            },
+            "3.3.3. Korozyondan ve Kireç Taşı Birikiminden Korunma": 142
+        },
+        "3.4. Güneş Enerji Sistemi Boylerleri": 146,
+        "3.5. Sıcak Su Tesisatı Sistemleri Tasarım Esasları": {
+            "3.5.1. Sıcak Su Tesisatı ile İlgili Pratik Notlar": 156,
+            "3.5.2. Sıcak Su İhtiyacı ve Sıcaklığı": 158,
+            "3.5.3. Isı İhtiyacının Belirlenmesi": {
+                "3.5.3.1. Kullanma Eşzaman Faktörü Yöntemi": 162,
+                "3.5.3.2. Kapasite Tanım Sayısına Göre Isı İhtiyacı Hesap Yöntemi": 164,
+                "3.5.3.3. Tüketim Eğrisine Göre Hesap Yöntemi": 165
+            },
+            "3.5.4. Kazan Gücü": {
+                "3.5.4.1. Güç Tanım Sayılarına (NL) Göre Isıtıcı ve Depo Tasarımı": 165,
+                "3.5.4.2. Gerekli İlave Kazan Gücü": 166
+            },
+            "3.5.5. Isıtma Süresi": 168,
+            "3.5.6. Boyler Hacmi": 168,
+            "3.5.7. Boyler Isıtma Yüzeyi": 168,
+            "3.5.8. Genleşme Kabı": 169
+        },
+        "3.6. Boru Tesisatının Hesabı": {
+            "3.6.1. Isıl İzolasyon": 171,
+            "3.6.2. Sirkülasyon Hattı": 171,
+            "3.6.3. Isıtma Hatları": 172,
+            "3.6.4. Örnek 1 (Konut)": 172,
+            "3.6.5. Örnek 2 (Fabrika)": 173,
+            "3.6.6. Örnek 3 (Spor Salonları)": 173,
+            "3.6.7. Örnek 4 (Yüzme Havuzları Duşları)": 174
+        },
+        "3.7. Sıhhi Tesisat Proje Örnekleri": 174
+    },
+    "4. Kullanma Suyu Isıtılması": {
+        "4.1. Sistemle İlgili Hususlar": 192,
+        "4.2. Isı Diyagramı ile Boyler Seçimi": 193,
+        "4.3. Kullanma Suyu Isıtmasının Ekonomikliği": {
+            "4.3.1. Sıcak Suyun Kullanıcıya Verilmesi": 201,
+            "4.3.2. Sıcak Suyun Hazır Tutulması": 202,
+            "4.3.3. Isının Sıcak Suya Verilmesi": 205,
+            "4.3.4. Isı Üreticisinin Kayıpları": 206,
+            "4.3.5. Kullanma Suyu Isıtma Sisteminin Ekonomikliği": 212
+        },
+        "4.4. Boyler Konstrüksiyonları ve Buderus Ürün Teknolojisi": 214
+    },
+    "5. Temiz Su Tesisatı Boruları ve Armatürleri": {
+        "5.1. Borular": {
+            "5.1.1. Tesisle İlgili Tavsiyeler": 219,
+            "5.1.2. Bakır Borular": {
+                "5.1.2.1. Bakır Borulu Su Tesisatının Avantajları": 222
+            },
+            "5.1.3. Plastik Borular": {
+                "5.1.3.1. Polivinilklorid (PVC) Borular": 225,
+                "5.1.3.2. Polietilen (PE) Borular": 225,
+                "5.1.3.3. Polipropilen (PP) Borular": 225
+            }
+        },
+        "5.2. Boruların Isıl Yalıtımı": 225,
+        "5.3. Boruların Titreşim Yalıtımı": 226,
+        "5.4. Armatürler": {
+            "5.4.1. Ayırma Vanaları": 227,
+            "5.4.2. Sürgülü Valfler (Şiber Vanalar)": 227,
+            "5.4.3. Küresel Vanalar": 227,
+            "5.4.4. Kelebek Vanalar": 228,
+            "5.4.5. Vanalarda İşletme ve Bakım": 230,
+            "5.4.6. Musluklar": {
+                "5.4.6.1. Akış Kontrollü Musluklar": 230,
+                "5.4.6.2. Su Akış Miktarı Regülatörleri": 231
+            },
+            "5.4.7. Emniyet Armatürleri (Basınç Düşürücüler)": 232,
+            "5.4.8. Çek Valfler": 233,
+            "5.4.9. Havalıklar ve Vakum Kırıcılar": 233,
+            "5.4.10. Şok Absorberler": 233,
+            "5.4.11. Boru Ayırıcı": 234
+        },
+        "5.5. Boru Tesisatının Düzenlenmesi": {
+            "5.5.1. Tesisatın Doldurulması ve Testi": 236
+        },
+        "5.6. Elektrik Motorlarının Koruma Sınıfları": 237
+    },
+    "6. Pis Su Tesisatı": {
+        "6.1. Pis Su Tesisatı Tasarım İlkeleri": 239,
+        "6.2. Pis Su Borularında Havalandırma Gereksinimi": {
+            "6.2.1. Havalandırma Sistemleri": 246,
+            "6.2.2. Havalandırma Borularının Boyutlandırılması": 251,
+            "6.2.3. Uygulamada Dikkat Edilecek Hususlar": 252,
+            "6.2.4. Sabun Köpüğü Basıncı": 255
+        },
+        "6.3. Pis Su Borularının Boyutlandırılması": {
+            "6.3.1. Örnek": 256
+        },
+        "6.4. Yağmur Suyu Tesisatı": {
+            "6.4.1. Yağış Miktarının ve Hızının Belirlenmesi": 262,
+            "6.4.2. Boru ve Oluk Boyutlarının Belirlenmesi": 268,
+            "6.4.3. Bina Dışı Yağmur Tesisatı": 272
+        },
+        "6.5. Pis Su Tesisatında Önemli Notlar": {
+            "6.5.1. Tasarımda Dikkat Edilecek Konular": 272,
+            "6.5.2. Uygulamada Dikkat Edilecek Konular": 275,
+            "6.5.3. Pis Suyun Pompalanması": 278,
+            "6.5.4. Geri Taşımaya Karşı Önlem": 283
+        },
+        "6.6. Tesisatın Denemesi": 284,
+        "6.7. Bina Dışı Bağlantı (Drenaj) Sistemleri": {
+            "6.7.1. Drenaj Hatları": 288,
+            "6.7.2. Toprak Altı Drenajı": 290,
+            "6.7.3. Drenaj Hatlarının Testi": 290
+        }
+    },
+    "7. Pis Su Boruları ve Tesisatta Kullanılan Elemanlar": {
+        "7.1. Duktil Borular": {
+            "7.1.1. Genel Standardı": 296,
+            "7.1.1.1. Spigot ve Soketli Borular (Muflu Borular)": 297,
+            "7.1.1.2. Flanşlı Borular ve Flanşlar": 297,
+            "7.1.2. Fittings": 300,
+            "7.1.3. Isısan Buderus Duktil Boruların Özellikleri": 300
+        },
+        "7.2. Isısan Buderus Duktil Borular Montaj Tekniği": {
+            "7.2.1. Kullanım Alanı, Transport ve Depolama": 304,
+            "7.2.2. Boru Çukurunun Açılması, Boruların Gömülmesi ve Montaj": 305
+        },
+        "7.3. Duktil Boru Hatlarının Sızdırmazlık Testleri ve Kontrolleri": {
+            "7.3.1. Doğal Akışlı Su Hatlarında Yüksek Basınç Testi": 305,
+            "7.3.2. Basınçlı Atık Su Hatlarında Yüksek Basınç Testleri": 305,
+            "7.3.3. Doğal Akışlı Hatların Vakum ile Sızdırmazlık Testi": 308
+        },
+        "7.4. Süzgeçler": {
+            "7.4.1. Avlu Süzgeçleri": 318,
+            "7.4.2. Yağmur Suyu Giderleri": 320,
+            "7.4.3. Köprü Giderleri": 323
+        },
+        "7.5. Rögarlar, Kontrol ve Temizleme Kapakları": {
+            "7.5.1. Rögar Kapakları": {
+                "7.5.1.1. Rögar Kapağı Modelleri": 327,
+                "7.5.1.2. Rögar Kapağı Montaj Notları": 332
+            },
+            "7.5.2. Ağaç Izgaraları": 332,
+            "7.5.3. Mazgallar": {
+                "7.5.3.1. Mazgal Tipleri": 334
+            }
+        },
+        "7.6. Duktil Borularda Buderus Rögar Sistemleri": {
+            "7.6.1. Hazır Rögar Parçaları": 337,
+            "7.6.2. Rögar Alt Parçası": 337,
+            "7.6.3. Rögar Sistemleri Boru Kapak Örnekleri": {
+                "7.6.3.1. Duktil Kanallarda Kontrol ve Temizleme Kapakları": 337,
+                "7.6.3.2. Duktil Kanallarda Kontrol ve Temizleme Kapakları Plan Görünüşleri": 338,
+                "7.6.3.3. Rögar Bağlantıları İçin Boru Geçiş Örnekleri": 338
+            },
+            "7.6.4. ATV-Şartnameleri A 142 ve M 146'ya Göre Atık Su Hatlarında Tek Cidarlı Boru Sistemleri": 338,
+            "7.6.5. Kapalı Boru Geçişli ve Boru Temizleme Kapaklı (RSI) Çift Cidarlı Boru Sistemlerinde Kuru Rögarlar": 344,
+            "7.6.6. Boru Sistemlerinde Havalandırma ve Egzost Rögarları": 346
+        },
+        "7.7. Ayırıcılar": {
+            "7.7.1. Benzin Ayırıcılar": {
+                "7.7.1.1. Klasik Tip Mineral Hafif Sıvı Ayırıcılar": 348,
+                "7.7.1.2. Çarpmalı Ayırıcılar": 349,
+                "7.7.1.3. Ayırıcı Anma Büyüklüğünün Belirlenmesi": 351,
+                "7.7.1.4. Kompakt Pis Su Çukurlu ve Pompalı Modüler Benzin Ayırma Sistemleri": 352,
+                "7.7.1.5. Uygulama ve Seçim Notları": 352
+            },
+            "7.7.2. Yağ Ayırıcılar": 355,
+            "7.7.2.1. Büyüklük Belirlenmesi": 357
+        }
+    },
+    "8. Sıhhi Gereçler": {
+        "8.1. Lavabolar": 359,
+        "8.2. Klozetler (Helalar)": {
+            "8.2.1. Alafranga Helalar (Klozetler)": 364,
+            "8.2.2. Hela Taşları": 370,
+            "8.2.3. Klozet Yıkanması": 372
+        },
+        "8.3. Pisuarlar": 374,
+        "8.4. Bideler": 376,
+        "8.5. Banyo Küvetleri": 377,
+        "8.6. Duşlar": 381,
+        "8.7. Mutfak Evyeleri": 384
+    },
+    "9. Yüksek Yapılarda Sıhhi Tesisat": {
+        "9.1. Temiz Su Tesisatı": {
+            "9.1.1. Amerika'da Yüksek Blok Uygulamaları": 390,
+            "9.1.2. Kullanma Sıcak Suyu Tesisatı": 391,
+            "9.1.3. Kendi Kendine Ayar Yapan Şerit Isıtıcı ve Tek Borulu Sıcak Su Dağıtım Sistemi": 398,
+            "9.1.4. Merkezi İçme Suyu Tesisatı": 401
+        },
+        "9.2. Yüksek Blok Pis Su Tesisatı": {
+            "9.2.1. Havalandırma Tesisatı": 403,
+            "9.2.2. Islak Kolonlar": 410,
+            "9.2.3. Yağmur Suyu": 411
+        }
+    },
+    "10. Sulu Yangın Söndürme Tesisatı": {
+        "10.1. Giriş": 413,
+        "10.2. Su Depoları ve Yangın Pompaları": {
+            "10.2.1. Su Deposu Kapasitesi": 413,
+            "10.2.2. Yangın Pompaları ve Pompa İstasyonu": 414
+        },
+        "10.3. Yangın Dolapları": 415,
+        "10.4. Sprinkler Sistemleri": {
+            "10.4.1. Sprinkler Sistemi Tipleri": 416,
+            "10.4.2. Sprinkler Sistemi Zorunluluğu": 417,
+            "10.4.3. Sprinkler Sistemlerinin Dizaynı": 417
+        },
+        "10.5. Yangın Hidrantları": 419,
+        "10.6. Taşınabilir Yangın Söndürücüler": 420,
+        "10.7. Periyodik Testler ve Bakım": 421,
+        "10.8. Yüksek Binalarda Sulu Yangın Koruma Sistemleri": 421
+    },
+    "11. Hastanelerde Su Tesisatı Dizaynı": {
+        "11.1. Hastane Tipleri": 426,
+        "11.2. Performans Kriterleri": 426,
+        "11.3. Temel Sistemler": 427
+    },
+    "12. Konut Mutfak-Banyo Havalandırma, Buzdolabı ve Çamaşır Makineleri": {
+        "12.1. Mutfak Havalandırma": 428,
+        "12.2. Banyo ve Tuvalet Havalandırması": 428,
+        "12.3. Buzdolabı": {
+            "12.3.1. Buzdolabında Farklı Sıcaklık ve Nem Bölmelerinin Önemi (Zonlama)": 434,
+            "12.3.2. Faydalı Bilgiler": 434,
+            "12.3.3. Buzdolabı Karşılaştırma Tablosu": 441,
+            "12.3.4. Arama İlkleri": 441
+        },
+        "12.4. Çamaşır Makineleri": 442
+    },
+    "13. Endüstriyel Mutfak Tesisleri Planlaması": {
+        "13.1. Mutfak Tasarımı": 444,
+        "13.2. Mutfak Tasarımında Dikkate Alınacak Alanlar": 445,
+        "13.3. Mutfağın Görevi": 447
+    },
+    "14. Endüstriyel Çamaşırhane Tesislerinde Planlama": {
+        "14.1. Endüstriyel Çamaşırhane Ekipmanları": 452,
+        "14.2. Kapasite Hesap Yöntemleri": 456,
+        "14.3. Çamaşırhane Mahali İnşaat Özellikleri": 456
+    },
+    "15. Temiz Su Arıtılması": {
+        "15.1. Filtrasyon": {
+            "15.1.1. Hassas Filtrasyon": 459,
+            "15.1.2. Elek Filtreler": 459,
+            "15.1.3. Kartuş Filtreler": 460,
+            "15.1.4. Filtre Yatakları ile Filtrasyon": 460
+        },
+        "15.2. Su Yumuşatma": 461,
+        "15.3. Klor'dan, Renktan ve Kokudan Arındırma": {
+            "15.3.1. Aktif Karbon": 465
+        },
+        "15.4. Bakteriyolojik Arıtma": {
+            "15.4.1. Klor ve Türevleriyle Yapılan Oksidasyon": 466,
+            "15.4.2. Ultraviyole Cihazı": 466
+        }
+    },
+    "16. Atık Su Arıtma": {
+        "16.1. Fiziksel Arıtma": 467,
+        "16.2. Kimyasal Arıtma": 469,
+        "16.3. Biyolojik Arıtma": 470
+    },
+    "17. Yüzme Havuzları": {
+        "17.1. Havuzu Yerleştirirken Aranan Hususlar": {
+            "17.1.1. Havuz İnşaatı ve Buna Bağlı Tesisat ile İlgili Araştırılması Gerekli Hususlar": 472
+        },
+        "17.2. Yüzme Havuzları Tasarım Esasları": {
+            "17.2.1. Yüzme Havuzlarında Kullanılan Tek Katmanlı Kuvarz Kumlu Polyester Gövdeli Filtrelerin Ölçüleri": 475,
+            "17.2.2. Denge Tankı": 475,
+            "17.2.3. Skimmer": 476,
+            "17.2.4. Havuz Makina Daireleri": 477,
+            "17.2.5. Yüzme Havuzu ve Çevresinde Can Emniyeti İçin Kurallar": 481,
+            "17.2.6. Elektrik Tesisatı": 481
+        },
+        "17.3. Havuzun İnşaat ve Maliyetinin % Olarak Dökümü": 482,
+        "17.4. Yüzme Havuzu Suyu Isıtılması İçin Isı Değiştirici Seçimi": 482
+    },
+    "18. Basınçlı Hava Sistemleri": {
+        "18.1. Tasarım İlkeleri": 484,
+        "18.2. Hastane Hava Sistemleri": {
+            "18.2.1. Laboratuvar Basınçlı Hava Sistemleri": 486
+        },
+        "18.3. Endüstriyel Basınçlı Hava Sistemleri": {
+            "18.3.1. Kompresör Seçimi": 487,
+            "18.3.2. Boru Hattı Tasarımı": 487
+        }
+    },
+    "Kaynaklar": 488,
+    "Birimler ve Büyüklükler": 488
+}
