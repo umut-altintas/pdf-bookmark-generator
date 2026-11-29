@@ -1,8 +1,8 @@
 # PDF Bookmark Generator
 
-A simple Python program that adds custom bookmarks to a PDF file.
+A Python program that adds custom bookmarks to a PDF file using a JSON bookmark template.
 
-The program uses PyMuPDF to create bookmarks from a predefined template. It supports chapters, subsections, and nested subsections.
+The program uses PyMuPDF to create bookmarks. It supports chapters, subsections, and nested subsections.
 
 ## Requirements
 
@@ -12,12 +12,13 @@ The program uses PyMuPDF to create bookmarks from a predefined template. It supp
 ## Project Structure
 
 ```text
-PDF-Bookmark-Generator/
-│
-├── main.py
+pdf_bookmark_python/
 ├── .venv/
 ├── input/
-└── output/
+├── output/
+├── bookmark_pdf_json.py
+├── bookmark_template.json
+└── README.md
 ```
 
 ## How to Use
@@ -32,59 +33,53 @@ Non-PDF files are ignored.
 
 ### 2. Configure the Bookmarks
 
-Open `main.py` and find the `BOOKMARK_TEMPLATE` dictionary.
-
-Modify the dictionary according to the chapters and page numbers of your book.
+Open `bookmark_template.json` and define the bookmark titles and page numbers.
 
 Example:
 
-```python
-BOOKMARK_TEMPLATE = {
+```json
+{
     "Introduction": 1,
-
     "Chapter 1": {
         "Section 1.1": 5,
-        "Section 1.2": 10,
+        "Section 1.2": 10
     },
-
     "Chapter 2": {
         "Section 2.1": 20,
-        "Section 2.2": 25,
-    },
+        "Section 2.2": 25
+    }
 }
 ```
 
-The dictionary structure determines the bookmark hierarchy.
+The JSON structure determines the bookmark hierarchy:
 
 - A number represents the PDF page number.
-- A dictionary represents a chapter containing subsections.
-- Dictionaries can be nested to create additional levels of bookmarks.
+- An object represents a chapter or section containing subsections.
+- Objects can be nested to create additional levels of bookmarks.
 
-Page numbers must correspond to the actual PDF page numbers, starting from 1.
+Page numbers must correspond to the PDF page numbers, starting from 1. Use JSON numbers for page values, not quoted strings.
 
 ### 3. Run the Program
 
-The program must be executed using the provided virtual environment.
+Run the script using the provided virtual environment.
 
 **Windows:**
 
 ```powershell
-.\.venv\Scripts\python.exe main.py
+.\.venv\Scripts\python.exe bookmark_pdf_json.py
 ```
 
 **Linux:**
 
 ```bash
-./.venv/bin/python main.py
+./.venv/bin/python bookmark_pdf_json.py
 ```
 
 No additional user input is required.
 
 ### 4. Get the Output
 
-The program creates the bookmarked PDF inside the `output` folder.
-
-The output filename is generated automatically using the original PDF filename.
+The bookmarked PDF is saved in the `output` folder. The output filename is generated from the original PDF filename.
 
 For example:
 
@@ -102,37 +97,38 @@ output/book_bookmarked.pdf
 
 ### `get_input_pdf()`
 
-Finds the PDF file inside the input folder.
+Finds the PDF file in the input folder.
 
 - Ignores non-PDF files.
-- Raises an exception if no PDF is found.
-- Raises an exception if more than one PDF is found.
+- Raises an error if no PDF is found.
+- Raises an error if more than one PDF is found.
+
+### `load_bookmarks()`
+
+Reads the bookmark structure from `bookmark_template.json` and loads it as a Python dictionary.
 
 ### `build_toc()`
 
-Converts the bookmark template into the table of contents format required by PyMuPDF.
-
-It uses recursion to process nested dictionaries and generate the correct bookmark hierarchy.
+Converts the nested bookmark data into the table-of-contents format required by PyMuPDF. It processes nested sections recursively and determines the first page of each parent bookmark from its contents.
 
 ### `add_bookmarks()`
 
-Opens the input PDF, removes all existing bookmarks, and adds the new bookmarks generated from the template.
-
-The modified PDF is saved in the output folder.
+Opens the input PDF, removes existing bookmarks, adds the bookmarks generated from the JSON file, and saves the result in the output folder.
 
 ### `main()`
 
 Runs the complete process:
 
 1. Finds the input PDF.
-2. Generates the bookmarks.
-3. Saves the output PDF.
+2. Loads the bookmark data from the JSON file.
+3. Builds and adds the bookmarks.
+4. Saves the output PDF.
 
 ## Important Notes
 
-- Existing bookmarks are removed before new bookmarks are added.
+- Existing bookmarks are removed before the new bookmarks are added.
 - The original PDF in the input folder is not modified.
 - The output folder is created automatically if it does not exist.
-- The input folder should contain only one PDF file.
-- The bookmark template must be updated for each new book.
+- Keep only one PDF file in the input folder.
+- Update `bookmark_template.json` for each book.
 - The program does not automatically detect chapter titles or page numbers.
